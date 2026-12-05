@@ -49,6 +49,52 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;font-weight:600
 #rctm{position:absolute;left:8px;right:8px;bottom:70px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;gap:6px;z-index:2}#rctm .b{flex:1;font-size:18px;padding:12px 0}#rctm[hidden]{display:none}
 #rcjoin{position:absolute;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:3}#rcjoin[hidden]{display:none}.rcjc{width:min(340px,90vw);display:flex;flex-direction:column;gap:10px;text-align:center}#rccode{font-size:30px;text-align:center;letter-spacing:.2em;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-transform:uppercase}.rcjb{display:flex;gap:8px;justify-content:center}
 .box.sm{height:auto;width:min(420px,94vw)}#rmbig{font:700 44px/1 'Outfit',system-ui,sans-serif;letter-spacing:.18em;text-align:center;margin:6px 0}#rmqr{display:flex;justify-content:center}#rmqr svg{width:190px;height:190px;background:#fff;border-radius:8px}#rmlink{word-break:break-all;text-align:center}
+.fw{position:fixed;z-index:80;display:flex;flex-direction:column;min-width:140px;min-height:90px;max-width:96vw;max-height:92vh;overflow:hidden;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.3)}.fw[hidden]{display:none}
+.fwh{display:flex;align-items:center;gap:4px;padding:5px 6px;background:var(--op);cursor:grab;touch-action:none;user-select:none}.fwt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:600}.fwh .b{padding:2px 7px}
+.fwb{flex:1;overflow:auto;padding:6px}.fwg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:5px}.k.del{outline:2px dashed #d33}
+.fwf{display:flex;flex-direction:column;gap:5px;margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}.fwf input,.fwf select,#klbody select{padding:5px;border:1px solid var(--line);border-radius:6px;background:var(--key)}
+.fws{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:4px;margin-bottom:5px}.fws>svg{flex:1;cursor:pointer;min-width:0}
+.fwr{position:absolute;right:0;bottom:0;width:20px;height:20px;cursor:nwse-resize;touch-action:none;background:linear-gradient(135deg,transparent 50%,var(--mut) 50%,var(--mut) 58%,transparent 58%,transparent 70%,var(--mut) 70%,var(--mut) 78%,transparent 78%)}
+.klr{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--line)}.klc{display:inline-flex}.klc .b{padding:3px 6px}
+:root{--bg:#f2f3f5;--panel:#fff;--ink:#1e2128;--mut:#7a8190;--line:#e3e5ea;--key:#f1f2f5;--acc:#4a67e8;--op:#e6ebfd}
+[data-theme=dark]{--bg:#1e1f22;--panel:#2b2d31;--ink:#f2f3f5;--mut:#9ca2ae;--line:#3b3d44;--key:#383a40;--acc:#5865f2;--op:#3a416f}
+body{font:14px/1.35 Inter,'Segoe UI',system-ui,sans-serif}
+#tb{gap:4px;padding:6px 10px;border-bottom:1px solid var(--line)}.tbg{gap:2px;padding-right:8px;margin-right:4px}
+.b{border:0;background:transparent;border-radius:8px;padding:7px 9px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:500}.b:hover{background:var(--key);filter:none}.b.on{background:var(--op);color:var(--acc)}.b.pri{background:var(--acc);color:#fff}.b.pri:hover{filter:brightness(1.08);background:var(--acc)}
+.b svg,.ic svg,.sb svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#bdark .i-sun,#bdark[data-on="1"] .i-moon{display:none}#bdark[data-on="1"] .i-sun{display:block}
+#side{width:68px;padding:10px 6px;gap:14px;border-left:1px solid var(--line)}.sh{font-weight:600;letter-spacing:.06em}
+.sb{flex-direction:column;gap:3px;padding:8px 2px;font-size:10.5px;font-weight:500;color:var(--mut);width:100%}.sb:hover{color:var(--ink)}.sb.on{color:var(--acc)}
+.pillv{display:flex;flex-direction:column;background:var(--key);border-radius:9px;padding:2px;gap:2px}.pillv button{border:0;background:transparent;border-radius:7px;padding:5px 2px;font-size:11px;cursor:pointer}.pillv button.on{background:var(--panel);box-shadow:0 1px 3px rgba(0,0,0,.18);color:var(--acc)}
+.row2{display:flex;gap:2px}.row2 .b{flex:1;padding:6px 0}
+#dock{border-top:1px solid var(--line);padding:8px 10px}.k{border-radius:10px;background:var(--key);transition:background .1s}.k:hover{background:var(--op)}
+.modal .box,.fl{border-radius:14px}
+.fl{position:fixed;z-index:80;display:flex;flex-direction:column;min-width:150px;min-height:96px;max-width:96vw;max-height:94vh;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.28);overflow:hidden}
+.flh{display:flex;align-items:center;gap:2px;padding:6px 6px 6px 12px;border-bottom:1px solid var(--line);cursor:grab;touch-action:none;user-select:none}.flt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;font-size:13px}.flh .b{padding:5px}
+.flb{flex:1;overflow:auto;padding:8px}.flg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
+.k.del{position:relative}.k.del::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .1s;background:rgba(229,57,53,.62) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/42% no-repeat}.k.del:hover::after{opacity:1}
+.flf{display:flex;flex-direction:column;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}.flf input,.flf select,#kl select{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--key);outline:0}.flf input:focus,.flf select:focus{border-color:var(--acc)}
+.fls{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin-bottom:6px;color:var(--ink)}.fls .th{flex:1;min-width:0;cursor:pointer;overflow:auto}.fls svg{display:block;color:var(--ink)}.b.warn{background:#e53935;color:#fff}
+.flr{position:absolute;right:0;bottom:0;width:20px;height:20px;cursor:nwse-resize;touch-action:none;background:linear-gradient(135deg,transparent 52%,var(--mut) 52%,var(--mut) 60%,transparent 60%,transparent 72%,var(--mut) 72%,var(--mut) 80%,transparent 80%);opacity:.7}
+.klr{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}.klc{display:inline-flex;background:var(--key);border-radius:8px}.klc .b{padding:4px 6px}
+.mut{color:var(--mut);padding:6px}
+:root{--kb:#fff;--ko:#e9edfd;--ka:#1f3bb8;--kh:#f1f3f8;--ks:0 1px 0 rgba(20,30,60,.12)}
+[data-theme=dark]{--kb:#3a3c43;--ko:#464b86;--ka:#fff;--kh:#45474f;--ks:0 1px 0 rgba(0,0,0,.35)}
+.b.on,.sb.on{color:#1f3bb8}.b.on{background:#dfe5fc}[data-theme=dark] .b.on,[data-theme=dark] .sb.on{color:#fff}[data-theme=dark] .b.on{background:#4a4fa6}
+.k{background:var(--kb);color:var(--ink);box-shadow:var(--ks),inset 0 0 0 1px var(--line)}.k:hover{background:var(--kh)}.k.o{background:var(--ko);color:var(--ka)}.k.o:hover{filter:brightness(.97)}.k.sel{outline:2px solid var(--acc);outline-offset:1px}
+#dock{background:var(--bg)}
+.ki{background:#fafbfc}[data-theme=dark] .ki{background:var(--bg)}
+.modal{z-index:3000}#toast{z-index:4000}
+.row2{background:var(--key);border-radius:10px;padding:3px;margin-top:10px;gap:2px}.row2 .b:hover{background:var(--panel)}
+#modep{position:relative;cursor:pointer;gap:2px;padding:2px}#modep button{position:relative;z-index:1;pointer-events:none;background:transparent!important;box-shadow:none!important;color:var(--mut);transition:color .2s}#modep button.on{color:#fff!important}
+#modep::before{content:"";position:absolute;left:2px;right:2px;top:2px;height:calc((100% - 6px)/2);background:var(--acc);border-radius:7px;transition:transform .22s cubic-bezier(.4,0,.2,1)}
+#modep:has(button[data-m="eq"].on)::before{transform:translateY(calc(100% + 2px))}
+.klib{display:flex;flex-direction:column;gap:6px;min-height:0;flex:1}.klib>input{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--key);outline:0}.klg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:5px;overflow:auto;flex:1;align-content:start}.klg .k{height:38px}
+.box.ke{width:min(920px,96vw);height:min(92vh,780px);gap:8px}.kep{flex:1;overflow:auto;min-height:130px;display:flex;flex-direction:column;gap:6px}
+.ker{display:flex;gap:6px;align-items:center;padding:6px;border-radius:12px;border:1px solid var(--line)}.ker.act{background:var(--op)}.ker.new{justify-content:center;border-style:dashed;color:var(--mut);cursor:pointer;padding:10px}.kerc{display:flex;flex:none}.kerk{display:flex;gap:4px;flex:1;min-width:0}.kerk .k{flex:1;max-width:66px;height:40px}
+.kesel{display:flex;align-items:center;gap:6px;min-height:34px;flex-wrap:wrap}
+@media(min-width:821px){#app{display:grid;grid-template-columns:minmax(0,1fr) auto 68px;grid-template-rows:auto auto minmax(0,1fr)}
+#banner,#tb{grid-column:1/-1}#banner{grid-row:1}#tb{grid-row:2}#mid{display:contents}#pages{grid-column:1;grid-row:3;min-height:0}#dock{grid-column:2;grid-row:3;width:344px;border-top:0;border-left:1px solid var(--line);overflow-y:auto}#side{grid-column:3;grid-row:3;width:auto}.dk{max-width:none;margin:0}}
 </style></head><body>
 <div id="app">
 <div id="banner" hidden><span id="bantxt"></span><button class="b pri" id="banok">Restore</button><button class="b" id="bannope">Dismiss</button></div>
@@ -57,7 +103,7 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;font-weight:600
  <div class="tbg"><button class="b" id="zout">−</button><span id="zlab" style="min-width:42px;text-align:center">100%</span><button class="b" id="zin">+</button><button class="b" id="zfit" title="Fit width">⤢</button></div>
  <div class="tbg"><button class="b" id="pprev">‹</button><span id="plab" style="min-width:48px;text-align:center">–</span><button class="b" id="pnext">›</button></div>
  <div class="tbg"><button class="b" id="bundo" title="Undo">↶</button><button class="b" id="bredo" title="Redo">↷</button></div>
- <div class="tbg"><button class="b" id="bdark" title="Dark mode">☾</button><button class="b" id="bkeys">⌨ Keys</button></div>
+ <div class="tbg"><button class="b" id="bdark" title="Dark mode">☾</button><button class="b" id="bkeys">⌨ Keys</button><button class="b" id="bmen" title="Floating button menus and saved equations">▦ Menus</button></div>
 </div>
 <div id="mid">
 <div id="pages" data-tool="text"></div>
@@ -66,28 +112,58 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;font-weight:600
  <div class="sg"><div class="sh">Typing</div><div class="pillv" id="modep" title="Switch between normal text and equations"><button data-m="text" class="on">Text</button><button data-m="eq">Equation</button></div><div class="row2"><button class="b" id="fsm" title="Smaller text">A−</button><button class="b" id="fsp" title="Larger text">A+</button></div></div>
  <div class="sg"><div class="sh">Stroke</div><div id="widths"></div><button class="b sb" id="bsmooth" title="Smooth the curve after you lift the pen"><span class="ic">〰</span>Smooth</button></div>
  <div class="sg"><div class="sh">Colour</div><div id="sws"></div></div>
- <div class="sg"><button class="b sb" id="bins" title="Insert any symbol"><span class="ic">⌕</span>Insert</button><button class="b sb" id="bdock" title="Equation keypad"><span class="ic">⌨</span>Keypad</button><button class="b sb" id="bremote" title="Use a phone as a remote keypad"><span class="ic">📱</span>Phone</button></div>
+ <div class="sg"><button class="b sb" id="bins" title="Insert any symbol"><span class="ic">⌕</span>Insert</button><button class="b sb" id="bkl" title="Customize the keypad layout"><span class="ic">✎</span>Layout</button><button class="b sb" id="bdock" title="Equation keypad"><span class="ic">⌨</span>Keypad</button><button class="b sb" id="bremote" title="Use a phone as a remote keypad"><span class="ic">📱</span>Phone</button></div>
 </aside>
 </div>
 <div id="dock" hidden><div class="dk" id="dk"></div></div>
 </div>
 <div id="rc" hidden>
- <div class="rct"><span id="rcst">Not connected</span><div class="pillh" id="rcmode"><button data-m="text">Text</button><button data-m="eq">Equation</button></div><button class="b" id="rcun" title="Undo">↶</button><button class="b" id="rcre" title="Redo">↷</button><button class="b" id="rcx" title="Leave remote">✕</button></div>
+ <div class="rct"><span id="rcst">Not connected</span><div class="pillh" id="rcmode"><button data-m="text">Text</button><button data-m="eq">Equation</button></div><button class="b" id="rcun" title="Undo">Undo</button><button class="b" id="rcre" title="Redo">Redo</button><button class="b" id="rcx" title="Leave remote">Leave</button></div>
  <div id="rcdisp"><svg id="rcsvg" xmlns="http://www.w3.org/2000/svg"></svg><div id="rcempty">Tap on the board with the Write tool to start a box, then type here.</div><div class="sv-chip big" id="rcchip" hidden></div></div>
  <div id="rctm" hidden></div>
  <div id="rckeys"></div><div id="rcqw" hidden></div>
- <div class="rcb"><button class="b" id="rcsh">⇧ Select</button><button class="b" id="rcen">↵ New line</button><button class="b" id="rcesc">Done ⎋</button><button class="b" id="rckbd">Aa Keyboard</button></div>
+ <div class="rcb"><button class="b" id="rcsh">Select</button><button class="b" id="rcen">New line</button><button class="b" id="rcesc">Done</button><button class="b" id="rckbd">Keyboard</button></div>
  <div id="rcjoin"><div class="rcjc"><h2>Join a board</h2><p class="hint">Enter the code shown on the board (Phone button).</p><input id="rccode" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="CODE"><div class="rcjb"><button class="b pri" id="rcgo">Connect</button><button class="b" id="rccancel">Cancel</button></div><p id="rcjmsg" class="hint"></p></div></div>
 </div>
-<div class="modal" id="rm" hidden><div class="box sm"><div style="display:flex;align-items:center;gap:8px"><h2 style="margin:0;flex:1">📱 Phone remote</h2><button class="b" id="rmx">✕</button></div>
+<div class="modal" id="rm" hidden><div class="box sm"><div style="display:flex;align-items:center;gap:8px"><h2 style="margin:0;flex:1">Phone remote</h2><button class="b" id="rmx">Close</button></div>
  <p class="hint" id="rmhelp">Use a phone as the keypad for this board. Both devices need internet to pair; after that the phone talks to the board directly.</p>
  <div id="rmbody"><button class="b pri" id="rmstart">Start sharing</button></div>
  <div id="rmcode" hidden><div id="rmbig"></div><div id="rmqr"></div><div class="hint" id="rmlink"></div></div>
  <div id="rmst" class="hint"></div>
  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="b" id="rmstop" hidden>Stop sharing</button><button class="b" id="rmjoin">This device is the remote…</button></div></div></div>
+<div id="pmount"></div>
 <div id="svhost"></div><div id="tmenu" hidden></div><div id="toast"></div>
-<div class="modal" id="kd" hidden><div class="box"><div style="display:flex;gap:8px;align-items:center"><h2 style="margin:0;flex:1">Keybinds &amp; preferences</h2><button class="b on" id="kt1">App shortcuts</button><button class="b" id="kt2">Equation keys</button><button class="b" id="kdx">✕</button></div><div id="kdbody"></div><div style="display:flex;justify-content:space-between"><button class="b" id="kdreset">Reset defaults</button><button class="b pri" id="kdone">Done</button></div></div></div>
+<div class="modal" id="kd" hidden><div class="box"><div style="display:flex;gap:8px;align-items:center"><h2 style="margin:0;flex:1">Keybinds &amp; preferences</h2><button class="b on" id="kt1">App shortcuts</button><button class="b" id="kt2">Equation keys</button><button class="b" id="kdx">Close</button></div><div id="kdbody"></div><div style="display:flex;justify-content:space-between"><button class="b" id="kdreset">Reset defaults</button><button class="b pri" id="kdone">Done</button></div></div></div>
 <input id="kb" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><input type="file" id="fpdf" accept="application/pdf,.pdf" hidden>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+(()=>{if(!window.React||!window.ReactDOM)return;const h=React.createElement;
+const P={open:'M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z',newp:'M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8zM14 3v5h5',addp:'M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8zM14 3v5h5|M12 12v6M9 15h6',exp:'M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14',zo:'M5 12h14',zi:'M12 5v14M5 12h14',fit:'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',prev:'M14.5 6l-6 6 6 6',next:'M9.5 6l6 6-6 6',undo:'M9 14L4 9l5-5|M4 9h10a6 6 0 010 12h-3',redo:'M15 14l5-5-5-5|M20 9H10a6 6 0 000 12h3',moon:'M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z',sun:'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',keys:'M4 7h16a1 1 0 011 1v8a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1zM7 11h.01M11 11h.01M15 11h.01M7 14h10',menus:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',write:'M5 6V4h14v2M12 4v16M9 20h6',pen:'M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19zM14 7l3 3',hl:'M15 4l5 5-9 9-5-5zM6 13l-2 5 5-2M13 21h8',eraser:'M7 21h10M5 14l7-9 7 7-6 7H8zM9 10l6 6',move:'M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3',smooth:'M3 16c3-9 6-9 9-3s6 6 9-3',ins:'M6 20h4v-2a6 6 0 116 0v2h4',lay:'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0|M16 4v4M10 10v4M18 16v4',pad:'M5 3h14a1 1 0 011 1v16a1 1 0 01-1 1H5a1 1 0 01-1-1V4a1 1 0 011-1zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01',phone:'M8 2h8a1 1 0 011 1v18a1 1 0 01-1 1H8a1 1 0 01-1-1V3a1 1 0 011-1zM11 18h2',tm:'M3 18V8h8M7 8v10|M14 15h7',tp:'M3 18V8h8M7 8v10|M14 15h7M17.5 11.5v7',x:'M6 6l12 12M18 6L6 18',plus:'M12 5v14M5 12h14',trash:'M5 7h14M10 11v6M14 11v6M6 7l1 12a1 1 0 001 1h8a1 1 0 001-1l1-12M9 7V4h6v3',edit:'M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19zM14 7l3 3',check:'M5 12.5l4.5 4.5L19 7.5',mark:'M7 4h10a1 1 0 011 1v15l-6-4-6 4V5a1 1 0 011-1z',up:'M6 15l6-6 6 6',grip:'M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01'};
+const Ic=({n})=>h('svg',{viewBox:'0 0 24 24','aria-hidden':true},P[n].split('|').map((d,i)=>h('path',{key:i,d})));
+window.PPIc=Ic;window.PPh=h;window.PPP=P;
+const B=(id,n,t,p={})=>h('button',Object.assign({className:'b'+(p.pri?' pri':''),id,title:p.title||t},p.x),h(Ic,{n}),p.lab?h('span',null,t):null);
+const Side=(id,n,t,ti,x)=>h('button',Object.assign({className:'b sb',id,title:ti||t},x),h('span',{className:'ic'},h(Ic,{n})),t);
+const App=()=>h(React.Fragment,null,
+ h('div',{id:'banner',hidden:true},h('span',{id:'bantxt'}),h('button',{className:'b pri',id:'banok'},'Restore'),h('button',{className:'b',id:'bannope'},'Dismiss')),
+ h('div',{id:'tb'},
+  h('div',{className:'tbg'},B('bopen','open','Open PDF',{lab:1}),B('bnew','newp','New paper',{title:'A blank scratch page (plain, lined or graph)'}),B('badd','addp','Add page',{title:'Add a blank page after this one'}),B('bexp','exp','Export PDF',{lab:1,pri:1})),
+  h('div',{className:'tbg'},B('zout','zo','Zoom out'),h('span',{id:'zlab',style:{minWidth:42,textAlign:'center'}},'100%'),B('zin','zi','Zoom in'),B('zfit','fit','Fit width')),
+  h('div',{className:'tbg'},B('pprev','prev','Previous page'),h('span',{id:'plab',style:{minWidth:48,textAlign:'center'}},'-'),B('pnext','next','Next page')),
+  h('div',{className:'tbg'},B('bundo','undo','Undo'),B('bredo','redo','Redo')),
+  h('div',{className:'tbg'},h('button',{className:'b',id:'bdark',title:'Dark mode','data-on':'0'},h('span',{className:'i-moon'},h(Ic,{n:'moon'})),h('span',{className:'i-sun'},h(Ic,{n:'sun'}))),B('bkeys','keys','Keybinds',{lab:1}),B('bmen','menus','Menus',{lab:1,title:'Floating button menus and saved equations',x:{onClick:()=>dispatchEvent(new Event('pp:menus'))}}))),
+ h('div',{id:'mid'},h('div',{id:'pages','data-tool':'text'}),
+  h('aside',{id:'side'},
+   h('div',{className:'sg'},h('div',{className:'sh'},'Tools'),h('div',{id:'tools',className:'sg'},
+    [['text','write','Write','Write text and equations',1],['pen','pen','Pen','Pen'],['hl','hl','Mark','Highlighter'],['eraser','eraser','Erase','Eraser'],['move','move','Move','Move boxes']].map(t=>h('button',{key:t[0],className:'b sb'+(t[4]?' on':''),'data-tool':t[0],title:t[3]},h('span',{className:'ic'},h(Ic,{n:t[1]})),t[2])))),
+   h('div',{className:'sg'},h('div',{className:'sh'},'Typing'),h('div',{className:'pillv',id:'modep',title:'Switch between normal text and equations'},h('button',{'data-m':'text',className:'on'},'Text'),h('button',{'data-m':'eq'},'Eq')),h('div',{className:'row2'},B('fsm','tm','Smaller text'),B('fsp','tp','Larger text'))),
+   h('div',{className:'sg'},h('div',{className:'sh'},'Stroke'),h('div',{id:'widths'}),Side('bsmooth','smooth','Smooth','Smooth the curve after you lift the pen')),
+   h('div',{className:'sg'},h('div',{className:'sh'},'Colour'),h('div',{id:'sws'})),
+   h('div',{className:'sg'},Side('bins','ins','Symbols','Insert any symbol'),Side('bkl','lay','Layout','Customize the keypad layout',{onClick:()=>dispatchEvent(new Event('pp:kl'))}),Side('bdock','pad','Keypad','Equation keypad'),Side('bremote','phone','Phone','Use a phone as a remote keypad')))),
+ h('div',{id:'dock',hidden:true},h('div',{className:'dk',id:'dk'})));
+const app=document.getElementById('app');ReactDOM.flushSync(()=>ReactDOM.createRoot(app).render(h(App)));
+})();
+</script>
 <script>
 /* ===== shared equation engine (built from equation-pad.html) ===== */
 const FF="'Cambria Math','STIX Two Math','STIXGeneral','Times New Roman',Times,serif",SZ=44;
@@ -283,6 +359,7 @@ add('lb','[','',C('[','['));add('rb',']','',C(']',']'));add('lc','{','',C('{','\
 [['approx','≈','\\approx'],['equiv','≡','\\equiv'],['sim','∼','\\sim'],['propto','∝','\\propto'],['ll','≪','\\ll'],['gg','≫','\\gg'],['in','∈','\\in'],['notin','∉','\\notin'],['subset','⊂','\\subset'],['subseteq','⊆','\\subseteq'],['supset','⊃','\\supset'],['supseteq','⊇','\\supseteq'],['cup','∪','\\cup'],['cap','∩','\\cap'],['empty','∅','\\emptyset'],['forall','∀','\\forall'],['exists','∃','\\exists'],['neg','¬','\\neg'],['land','∧','\\land'],['lor','∨','\\lor'],['implies','⇒','\\Rightarrow'],['iff','⇔','\\Leftrightarrow'],['rarr','→','\\to'],['larr','←','\\leftarrow'],['lrarr','↔','\\leftrightarrow'],['mapsto','↦','\\mapsto'],['angle','∠','\\angle'],['deg','°','^\\circ'],['parallel','∥','\\parallel'],['perp','⊥','\\perp'],['therefore','∴','\\therefore'],['because','∵','\\because'],['circ','∘','\\circ'],['cdot','·','\\cdot'],['mp','∓','\\mp'],['inf','∞','\\infty'],['partial','∂','\\partial'],['nabla','∇','\\nabla'],['R','ℝ','\\mathbb{R}'],['N','ℕ','\\mathbb{N}'],['Z','ℤ','\\mathbb{Z}'],['Q','ℚ','\\mathbb{Q}'],['C','ℂ','\\mathbb{C}'],['prime','′','\\prime'],['percent','%','\\%'],['fact','!','!'],['bar','|','|'],['colon',':',':'],['ellip','…','\\ldots']].forEach(([n,c,l])=>add('sy_'+n,c,'',C(c,l)));
 ['ln','log','exp','sec','csc','cot','sinh','cosh','tanh'].forEach(t=>add('f_'+t,t,'',()=>fn_(t,'\\'+t)));
 ['a','b','c','n','m','k','t','z'].forEach(l=>add('v_'+l,l,'',C(l)));
+add('ans','ans','',C('ans','\\mathrm{ans}'),'o');add('nl','↵ Next line','',()=>{if(SC&&SC.visible())SC.accept();if(U.atom)leaveAtom(1);insBr()},'o');
 const byId=Object.fromEntries(A.map(a=>[a.id,a]));
 A.forEach(a=>{if(/^(g_|v_)/.test(a.id))a.html=MI(a.label);if(/^(g_|G_|sy_|v_)/.test(a.id)||['mixed','sum','prod','intab','lim','uni','ints','int','iint','iiint','oint','dd','lb','rb','lc','rc'].includes(a.id))a.v=true});
 const NM={frac:'Fraction',mixed:'Mixed fraction',insert:'Insert symbol…',solveok:'Accept live answer',solvefmt:'Change answer format',sqrt:'Square root',nroot:'Nth root',pow:'Power (xⁿ)',sq:'Square (x²)',sub:'Subscript (xₙ)',trig:'Trig menu',itrig:'Inverse trig menu',sin:'sin',cos:'cos',tan:'tan',asin:'sin⁻¹',acos:'cos⁻¹',atan:'tan⁻¹',x:'x',y:'y',pi:'pi',theta:'theta',plus:'Plus',minus:'Minus',times:'Times',div:'Divide',eq:'Equals',pm:'Plus / minus',comma:'Comma',dot:'Decimal point',lp:'Bracket (',rp:'Bracket )',lb:'Square [',rb:'Square ]',lc:'Curly {',rc:'Curly }',le:'Less or equal',ge:'Greater or equal',ne:'Not equal',sum:'Sum',prod:'Product',intab:'Definite integral',lim:'Limit',uni:'Big union',ints:'Big intersection',int:'Integral',iint:'Double integral',iiint:'Triple integral',oint:'Contour integral',dd:'Differential d',left:'Move left',right:'Move right',up:'Move up',down:'Move down',bs:'Delete (DEL)',clear:'Clear all (AC)',undo:'Undo',redo:'Redo',copy:'Copy LaTeX',copyimg:'Copy image',png:'Save PNG',png8:'Save PNG 8×',svg:'Save SVG'};
@@ -298,7 +375,10 @@ const IC={plus:'M12 5v14M5 12h14',minus:'M5 12h14',times:'M6 6l12 12M18 6L6 18',
  le:'M18 4L7 10l11 6M7 20h11',ge:'M6 4l11 6L6 16M6 20h11',ne:'M5 9h14M5 15h14M16 4L8 20',pm:'M12 4v10M7 9h10M7 19h10'};
 A.forEach(a=>{if(IC[a.id])a.html=`<svg viewBox="0 0 24 24"${a.id==='div'?' style="stroke-width:3.6"':''}><path d="${IC[a.id]}"/></svg>`});
 byId.frac.html='𝑎⁄𝑏';byId.x.html='𝑥';byId.y.html='𝑦';byId.theta.html='𝜃';byId.pi.html='𝜋';
-const DEFLAY=['left up down right undo redo','frac sqrt nroot sq pow sub','trig itrig x y theta pm','lp rp le ge ne mixed','d7 d8 d9 bs clear','d4 d5 d6 times div','d1 d2 d3 plus minus','d0 dot pi comma eq'].map(r=>r.split(' '));
+NM.ans='ans (last answer)';NM.nl='Next line';
+const DEFLAY=['left up down right undo redo','frac sqrt nroot sq pow sub','trig itrig x y theta pm','lp rp le ge ne mixed','d7 d8 d9 bs clear','d4 d5 d6 times div','d1 d2 d3 plus minus','d0 dot pi comma eq','ans nl'].map(r=>r.split(' '));
+let LAY=DEFLAY.map(r=>r.slice());try{const t=JSON.parse(localStorage.getItem('pp-lay')||'null');if(Array.isArray(t)&&t.length&&t.every(r=>Array.isArray(r)&&r.length&&r.length<=12&&r.every(id=>byId[id])))LAY=t}catch(e){}
+const saveLAY=()=>{try{localStorage.setItem('pp-lay',JSON.stringify(LAY))}catch(e){}};
 
 /* ---------- plain text -> equation (rule-based parser, no AI) ---------- */
 const GREEK={mu:['μ','\\mu'],rho:['ρ','\\rho'],tau:['τ','\\tau'],eta:['η','\\eta'],psi:['ψ','\\psi'],chi:['χ','\\chi'],zeta:['ζ','\\zeta'],kappa:['κ','\\kappa'],pi:['π','\\pi'],theta:['θ','\\theta'],alpha:['α','\\alpha'],beta:['β','\\beta'],gamma:['γ','\\gamma'],delta:['δ','\\delta'],lambda:['λ','\\lambda'],sigma:['σ','\\sigma'],omega:['ω','\\omega'],phi:['φ','\\phi'],epsilon:['ε','\\epsilon']};
@@ -403,7 +483,7 @@ const Solve=(()=>{
    if(v==='+')T.push({k:'o',v:'+'});else if(v==='−'||v==='-')T.push({k:'o',v:'-'});else if(v==='×'||v==='·'||v==='∗')T.push({k:'o',v:'*'});else if(v==='÷'||v==='/')T.push({k:'o',v:'/'});
    else if(v==='('||v==='['||v==='{')T.push({k:'l'});else if(v===')'||v===']'||v==='}')T.push({k:'r'});
    else if(v==='!')T.push({k:'fact'});else if(v==='%')T.push({k:'pct'});else if(FNS[v])T.push({k:'fn',v:FNS[v]});
-   else if(n.up&&v==='d')T.push({k:'dif'});else if(v===' '||v==='\u2005')continue;
+   else if(v==='ans'||(v==='a'&&arr[i+1]&&arr[i+1].t==='c'&&arr[i+1].v==='n'&&arr[i+2]&&arr[i+2].t==='c'&&arr[i+2].v==='s')){if(v==='a')i+=2;T.push({k:'id',v:'ans'})}else if(n.up&&v==='d')T.push({k:'dif'});else if(v===' '||v==='\u2005')continue;
    else if(/^[A-Za-z\u03b1-\u03c9]$/.test(v))T.push({k:'id',v});else if(v==='=')T.push({k:'eq'});
    else throw new SErr('unsupported symbol')}
   else if(n.t==='s')T.push({k:'sup',n});else if(n.t==='u')T.push({k:'sub',n});else T.push({k:'node',n})}
@@ -462,9 +542,9 @@ const Solve=(()=>{
  function at(arr,i){if(i<2||arr[i-1].t!=='c'||arr[i-1].v!=='=')return null;let j=i-2;while(j>=0&&!(arr[j].t==='c'&&arr[j].v.length===1&&'=≈≤≥<>≠→'.includes(arr[j].v)))j--;const ex=arr.slice(j+1,i-1);if(!ex.length)return null;
   let ast;try{ast=parse(ex)}catch(e){return null}
   if(ast.k==='num'||(ast.k==='neg'&&ast.a.k==='num'))return null;
-  let v;try{v=ev(ast,{},S)}catch(e){return e instanceof SErr&&!/^unbound/.test(e.message)?{error:e.message}:null}
+  let v;try{v=ev(ast,Solve.ans?{ans:Solve.ans}:{},S)}catch(e){return e instanceof SErr&&!/^unbound/.test(e.message)?{error:e.message}:null}
   return{key:tex(ex)+S.ang,value:v,fmts:fmts(v,S)}}
- return{at,S,fmts,eval:(arr)=>ev(parse(arr),{},S)}})();
+ return{at,S,fmts,eval:(arr)=>ev(parse(arr),Solve.ans?{ans:Solve.ans}:{},S)}})();
 /* ---------- symbols (for the Insert palette and LaTeX import) ---------- */
 const SYM=`α \\alpha alpha
 β \\beta beta
@@ -704,7 +784,7 @@ function makeSolveChip(host,h){
  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a,S=Solve.S;
   if(a==='ok')api.accept();else if(a==='fmt')api.cycle();else if(a==='ang'){S.ang=S.ang==='deg'?'rad':'deg';sv();h.refresh&&h.refresh()}else if(a==='dm'){S.dp=Math.max(0,S.dp-1);sv();h.refresh&&h.refresh()}else if(a==='dp'){S.dp=Math.min(12,S.dp+1);sv();h.refresh&&h.refresh()}});
  const api={el,update(arr,i){const r=Solve.at(arr,i);if(!r){cur=null;draw();return}if(r.key!==key){key=r.key;fi=0}cur=r;draw()},
-  accept(){if(!cur||cur.error)return;const f=cur.fmts[fi%cur.fmts.length],n=f.nodes(),ap=f.approx;cur=null;draw();h.put(n,ap)},
+  accept(){if(!cur||cur.error)return;const f=cur.fmts[fi%cur.fmts.length],n=f.nodes(),ap=f.approx;Solve.ans=cur.value;toast('ans = '+f.text);cur=null;draw();h.put(n,ap)},
   cycle(){if(cur&&!cur.error){fi=(fi+1)%cur.fmts.length;draw()}},visible:()=>!!cur&&!cur.error,hide(){cur=null;draw()}};
  return api}
 function makeInsertPalette(h){
@@ -859,7 +939,9 @@ function enterAtom(it,where){U.atom=it;cur={arr:it.root,i:where==='end'?it.root.
 function exitAtomQuiet(){if(U.atom&&U.atom.root.length===0&&U.box){const k=U.box.s.indexOf(U.atom);if(k>=0){U.box.s.splice(k,1);U.caret=k}}U.atom=null;cur={arr:DUMMY,i:0};anc=null}
 function leaveAtom(dir){if(!U.atom)return;const k=U.box.s.indexOf(U.atom);if(U.atom.root.length===0){U.box.s.splice(k,1);U.caret=k}else U.caret=k+(dir>0?1:0);U.atom=null;cur={arr:DUMMY,i:0};anc=null;SC.hide();afterEdit()}
 function blurBox(){U.sel=null;const b=U.box;exitAtomQuiet();if(b&&b.s.length===0&&U.page)U.page.items=U.page.items.filter(x=>x!==b);U.box=null;SC.hide();const pg=U.page;if(pg)repaint(pg);commit()}
-function newBox(pg,x,y){const bx=Math.max(14,x-U.lead),w=clamp(pg.w-bx-18,140,460),b={k:'box',id:uid(),x:Math.min(bx,pg.w-w-8),y:Math.max(8,y-U.fs*1.4),w,fs:U.fs,color:U.color,s:[]};U.sel=null;pg.items.push(b);U.box=b;setPage(pg);U.caret=0;U.atom=null;cur={arr:DUMMY,i:0};if(U.mode==='eq')startAtomEmpty();else afterEdit();focusKb()}
+U.margin=+(localStorage.getItem('pp-margin')||48);let LC=null;
+function newBox(pg,x,y,cursor){let bx,w;if(cursor){bx=Math.max(14,x-U.lead);w=clamp(pg.w-bx-18,140,460);bx=Math.min(bx,pg.w-w-8)}else{const m=clamp(U.margin,0,Math.max(0,(pg.w-140)/2));bx=m;w=pg.w-2*m}
+ const b={k:'box',id:uid(),x:bx,y:Math.max(8,y-U.fs*1.4),w,fs:U.fs,color:U.color,s:[]};U.sel=null;pg.items.push(b);U.box=b;setPage(pg);U.caret=0;U.atom=null;cur={arr:DUMMY,i:0};if(U.mode==='eq')startAtomEmpty();else afterEdit();focusKb();return b}
 function focusBox(b,pg,x,y){U.sel=null;if(U.box&&U.box!==b)blurBox();U.box=b;setPage(pg);exitAtomQuiet();const L=b._L||layoutBox(b);
  for(const ln of L.lines)for(const el of ln.els){if(!el.atom)continue;const it=b.s[el.i],ax=b.x+el.x+b.fs*.15,ay=b.y+ln.y;if(x>=ax-3&&x<=ax+it.row.w+3&&y>=ay-it.row.a-3&&y<=ay+it.row.d+3){enterAtom(it,'start');repaint(pg);const p=pickAt(it,x,y);if(p)cur=p;if(U.mode==='text'&&it.root.length&&cur.arr===it.root&&(cur.i===0||cur.i===it.root.length)){const k=b.s.indexOf(it);U.caret=cur.i===0?k:k+1;U.atom=null;cur={arr:DUMMY,i:0};anc=null}afterEdit();focusKb();return}}
  U.caret=caretAt(b,L,x,y);cur={arr:DUMMY,i:0};landOut();afterEdit();focusKb()}
@@ -922,7 +1004,8 @@ function dockRun(id){if(!U.box){toast('Click on the page with the Write tool fir
 byId.undo.fn=undo2;byId.redo.fn=redo2;byId.clear.fn=()=>{if(U.atom){U.atom.root.length=0;cur={arr:U.atom.root,i:0};anc=null}};byId.insert.fn=()=>IP.open();
 /* ---- keypad dock ---- */
 function trigMenu(w){const m=$('#tmenu');m.innerHTML='';['sin','cos','tan'].forEach(t=>{const id=(w==='i'?'a':'')+t,b=document.createElement('button');b.className='b';b.textContent=byId[id].label;b.onmousedown=e=>e.preventDefault();b.onclick=()=>{m.hidden=true;dockRun(id)};m.appendChild(b)});const r=$('#dk').getBoundingClientRect();m.style.left=r.left+'px';m.style.top=(r.top-52)+'px';m.hidden=false}
-(()=>{const dk=$('#dk');DEFLAY.forEach(rw=>rw.forEach(id=>{const a=byId[id],b=document.createElement('button');b.className='k '+a.cls+(a.v?' v':'');b.style.gridColumn='span '+60/rw.length;b.innerHTML=a.html||esc(a.label);b.onmousedown=e=>e.preventDefault();b.onclick=()=>{$('#tmenu').hidden=true;dockRun(id)};dk.appendChild(b)}))})();
+function buildDock(){const dk=$('#dk');dk.innerHTML='';LAY.forEach(rw=>{const n=rw.length,bs=Math.floor(60/n),rm=60%n;rw.forEach((id,k)=>{const a=byId[id],b=document.createElement('button');b.className='k '+a.cls+(a.v?' v':'');b.style.gridColumn='span '+(bs+(k<rm?1:0));b.innerHTML=a.html||esc(a.label);b.onmousedown=e=>e.preventDefault();b.onclick=()=>{$('#tmenu').hidden=true;dockRun(id)};dk.appendChild(b)})})}buildDock();
+
 /* ---- toolbar + events ---- */
 function updUI(){const n=D.pages.length;$('#plab').textContent=n?((U.page?U.page.i+1:1)+' / '+n):'–';$('#zlab').textContent=Math.round(D.zoom*100)+'%'}
 const SW=['#1f2a44','#d32f2f','#2e7d32','#000000','#ffd400'];SW.forEach((c,i)=>{const b=document.createElement('button');b.className='sw'+(c===U.color?' on':'');b.style.background=c;b.onclick=()=>{U.color=c;document.querySelectorAll('.sw').forEach(x=>x.classList.toggle('on',x===b));if(U.box){U.box.color=c;afterEdit()}};$('#sws').appendChild(b)});
@@ -948,14 +1031,16 @@ pgs.addEventListener('pointerdown',e=>{const pg=pageOf(e);if(!pg||e.button>0)ret
  if(fh==='del'){pg.items=pg.items.filter(i=>i!==ab);exitAtomQuiet();U.box=null;SC.hide();repaint(pg);commit();return}
  if(fh==='move'||U.tool==='move'){const b=fh==='move'?ab:boxAt(pg,x,y);if(b){U.box=b;setPage(pg);drag={k:'move',b,dx:x-b.x,dy:y-b.y,pg};pgs.setPointerCapture(e.pointerId);repaint(pg)}e.preventDefault();return}
  if(fh==='resize'){drag={k:'resize',b:ab,pg};pgs.setPointerCapture(e.pointerId);e.preventDefault();return}
- setPage(pg);const b=boxAt(pg,x,y);if(b){focusBox(b,pg,x,y);if(U.atom)drag={k:'asel',pg,it:U.atom,moved:false,s:{arr:cur.arr,i:cur.i}};else drag={k:'psel',pg,b,anchor:U.caret};pgs.setPointerCapture(e.pointerId)}else{if(U.box)blurBox();newBox(pg,x,y)}e.preventDefault()});
+ setPage(pg);const b=boxAt(pg,x,y),now=performance.now(),dbl=LC&&LC.pg===pg&&now-LC.t<380&&Math.hypot(x-LC.x,y-LC.y)<16;
+if(dbl){const nb=LC.nb;if(nb&&nb.s.length===0)pg.items=pg.items.filter(i=>i!==nb);LC=null;if(U.box)blurBox();newBox(pg,x,y,1);e.preventDefault();return}
+if(b){focusBox(b,pg,x,y);LC={t:now,x,y,pg};if(U.atom)drag={k:'asel',pg,it:U.atom,moved:false,s:{arr:cur.arr,i:cur.i}};else drag={k:'psel',pg,b,anchor:U.caret};pgs.setPointerCapture(e.pointerId)}else{if(U.box)blurBox();LC={t:now,x,y,pg,nb:newBox(pg,x,y,0)}}e.preventDefault()});
 pgs.addEventListener('pointermove',e=>{if(!drag)return;const pg=drag.pg,[x,y]=pt(e,pg);
  if(drag.k==='ink'){const p=drag.s.pts,n=p.length;if(Math.hypot(x-p[n-2],y-p[n-1])>.8){p.push(x,y);repaint(pg)}}
  else if(drag.k==='erase')eraseAt(pg,x,y);else if(drag.k==='move'){drag.b.x=x-drag.dx;drag.b.y=y-drag.dy;repaint(pg)}else if(drag.k==='resize'){drag.b.w=clamp(x-drag.b.x,60,pg.w-drag.b.x-6);repaint(pg)}
  else if(drag.k==='psel'){const idx=caretAt(drag.b,drag.b._L,x,y);U.anchor=drag.anchor;setSelTo(idx);repaint(pg)}
  else if(drag.k==='asel'){const q=pickAt(drag.it,x,y);if(q&&(q.arr!==cur.arr||q.i!==cur.i)){if(!drag.moved){anc={arr:drag.s.arr,i:drag.s.i};drag.moved=true}cur=q;SEL=selRange();repaint(pg)}}});
 pgs.addEventListener('pointerup',()=>{if(drag){const d=drag;drag=null;if(d.k==='ink'&&U.smooth)d.s.pts=smoothStroke(d.s.pts);repaint(d.pg);if(d.k==='asel'&&U.atom){SC.update(cur.arr,cur.i);if(!SC.el.hidden)placeChip(SC.el)}commit()}});
-document.addEventListener('keydown',e=>{const t=e.target;if(t&&t.id!=='kb'&&['INPUT','TEXTAREA','SELECT'].includes(t.tagName))return;if(IP.isOpen()||!$('#kd').hidden)return;
+document.addEventListener('keydown',e=>{const t=e.target;if(t&&t.id!=='kb'&&['INPUT','TEXTAREA','SELECT'].includes(t.tagName))return;if(IP.isOpen()||!$('#kd').hidden||!$('#kl').hidden)return;
  const c={type:'key',key:e.key,shift:e.shiftKey,ctrl:e.ctrlKey||e.metaKey,alt:e.altKey,src:'local'};if(c.key==='Dead'||c.key==='Process'||c.key==='Unidentified')return;if(PP.input(c))e.preventDefault()});
 const kb=$('#kb');let _nokb=0;function focusKb(){if(_nokb)return;if(matchMedia('(pointer:coarse)').matches)kb.focus()}
 kb.addEventListener('input',()=>{const v=kb.value;kb.value='';[...v].forEach(ch=>PP.input({type:'key',key:ch,src:'local'}))});
@@ -987,7 +1072,7 @@ const toggleSmooth=()=>{U.smooth=!U.smooth;savePrefs();renderWidths();toast('Pen
 $('#bsmooth').onclick=toggleSmooth;
 const nextColor=()=>{const i=SW.indexOf(U.color);const c=SW[(i+1)%SW.length];document.querySelectorAll('.sw')[SW.indexOf(c)].click()};
 /* ---- dark mode ---- */
-function setDark(on){document.documentElement.dataset.theme=on?'dark':'light';$('#bdark').textContent=on?'☀':'☾';try{localStorage.setItem('pp-theme',on?'dark':'light')}catch(e){}}
+function setDark(on){document.documentElement.dataset.theme=on?'dark':'light';$('#bdark').dataset.on=on?'1':'0';try{localStorage.setItem('pp-theme',on?'dark':'light')}catch(e){}}
 const toggleDark=()=>setDark(document.documentElement.dataset.theme!=='dark');$('#bdark').onclick=toggleDark;
 (()=>{let t=null;try{t=localStorage.getItem('pp-theme')}catch(e){}setDark(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)})();
 /* ---- solve panel sits well above the equation ---- */
@@ -1016,8 +1101,8 @@ function buildKeys(){const c=$('#kdbody');c.innerHTML='';
  if(kdTab==='app'){const mk=(list)=>{const g=document.createElement('div');g.className='kgrid';list.forEach(a=>{const r=document.createElement('div');r.className='ki';r.innerHTML=`<span class="nm">${esc(a.label)}</span>`;const b=document.createElement('button');b.className='chip'+(capA===a.id?' cap':'');b.textContent=capA===a.id?'press keys…':pretty(PK[a.id]);b.onclick=()=>{capA=capA===a.id?null:a.id;buildKeys()};const x=document.createElement('button');x.className='b xk';x.textContent='✕';x.onclick=()=>{PK[a.id]='';savePK();buildKeys()};r.append(b,x);g.appendChild(r)});return g};
   const h1=document.createElement('div');h1.className='kg';h1.innerHTML='<h4>Everyday</h4>';h1.appendChild(mk(APPA.filter(a=>a.m)));c.appendChild(h1);
   const d=document.createElement('details');d.className='more';d.innerHTML='<summary>More shortcuts (less common – tucked away)</summary>';d.appendChild(mk(APPA.filter(a=>!a.m)));c.appendChild(d);
-  const pr=document.createElement('div');pr.className='kg';pr.innerHTML=`<h4>Preferences</h4><div class="ki"><span class="nm">New text box starts this far left of where you click: <b id="leadv">${U.lead}</b> pt</span><input type="range" id="leadr" min="0" max="220" value="${U.lead}"></div><p class="hint">Plain-letter shortcuts (like P for pen) work when no text box is being edited. Shortcuts with Ctrl or Alt work any time.</p>`;c.appendChild(pr);
-  pr.querySelector('#leadr').oninput=e=>{U.lead=+e.target.value;pr.querySelector('#leadv').textContent=U.lead;savePrefs()}}
+  const pr=document.createElement('div');pr.className='kg';pr.innerHTML=`<h4>Preferences</h4><div class="ki"><span class="nm">Side margin of new text boxes (single click): <b id="leadv">${U.margin}</b> pt</span><input type="range" id="leadr" min="0" max="200" value="${U.margin}"></div><p class="hint">A single click makes a full-width box with this margin on both sides; a double-click places a box at the cursor. Plain-letter shortcuts (like P for pen) work when no text box is being edited. Shortcuts with Ctrl or Alt work any time.</p>`;c.appendChild(pr);
+  pr.querySelector('#leadr').oninput=e=>{U.margin=+e.target.value;pr.querySelector('#leadv').textContent=U.margin;try{localStorage.setItem('pp-margin',U.margin)}catch(x){}}}
  else{GROUPS.forEach(([t,ids])=>{const ok=ids.filter(i=>byId[i]);if(!ok.length)return;const g=document.createElement('div');g.className='kg';g.innerHTML='<h4>'+esc(t)+'</h4>';const gr=document.createElement('div');gr.className='kgrid';
    ok.forEach(id=>{const a=byId[id],r=document.createElement('div');r.className='ki';r.innerHTML=`<span class="gl">${a.html||esc(a.label)}</span><span class="nm">${esc(NM[id]||'')}</span>`;const b=document.createElement('button');b.className='chip'+(capE===id?' cap':'');b.textContent=capE===id?'press a key…':(B[id]||'—').replace('Arrow','');b.onclick=()=>{capE=capE===id?null:id;buildKeys()};const x=document.createElement('button');x.className='b xk';x.textContent='✕';x.onclick=()=>{B[id]='';saveBK();buildKeys()};r.append(b,x);gr.appendChild(r)});g.appendChild(gr);c.appendChild(g)})}}
 const saveBK=()=>{try{localStorage.setItem('eqpad-keys',JSON.stringify(B))}catch(e){}};
@@ -1138,7 +1223,7 @@ async function rcJoin(code){code=String(code).toUpperCase().replace(/[^A-Z0-9]/g
  const peer=new Peer();RC.peer=peer;
  peer.on('open',()=>{const conn=peer.connect('ppad-'+code,{reliable:true});conn.on('open',()=>PP.remote.attach(new PeerTransport(conn),'controller'));conn.on('close',()=>{if(RC.active&&PP.remote.role!=='controller')rcRetry()})});
  peer.on('error',e=>{if(e.type==='peer-unavailable'){rcStatus('No board with that code',1);$('#rcjmsg').textContent='No board with code '+code+'. Check the code on the board.';$('#rcjoin').hidden=false}else{rcStatus('Connection error: '+e.type,1);rcRetry()}})}
-function rcKeys(){const g=$('#rckeys');if(g.childElementCount)return;DEFLAY.forEach(rw=>rw.forEach(id=>{const a=byId[id],b=document.createElement('button');b.className='k '+a.cls+(a.v?' v':'');b.style.gridColumn='span '+60/rw.length;b.innerHTML=a.html||esc(a.label);b.onpointerdown=e=>e.preventDefault();b.onclick=()=>rcPress(id);g.appendChild(b)}))}
+function rcKeys(){const g=$('#rckeys');if(g.childElementCount)return;LAY.forEach(rw=>rw.forEach(id=>{const a=byId[id],b=document.createElement('button');b.className='k '+a.cls+(a.v?' v':'');b.style.gridColumn='span '+60/rw.length;b.innerHTML=a.html||esc(a.label);b.onpointerdown=e=>e.preventDefault();b.onclick=()=>rcPress(id);g.appendChild(b)}))}
 function rcPress(id){$('#rctm').hidden=true;if(id==='trig'||id==='itrig'){const w=id==='itrig'?'a':'',m=$('#rctm');m.innerHTML='';['sin','cos','tan'].forEach(t=>{const k=w+t,b=document.createElement('button');b.className='b';b.innerHTML=byId[k].html||esc(byId[k].label);b.onclick=()=>{m.hidden=true;PP.input({type:'act',id:k})};m.appendChild(b)});m.hidden=false;return}
  PP.input({type:'act',id,shift:!!RC.shift&&['left','right','up','down'].includes(id)});try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}}
 $('#rcmode').addEventListener('click',e=>{const b=e.target.closest('button');if(b){rcShowMode(b.dataset.m);PP.input({type:'mode',mode:b.dataset.m})}});
@@ -1151,4 +1236,74 @@ PP.rc={open:rcOpen,close:rcClose};
 (()=>{const m=/^#join=([A-Za-z0-9]{4,8})$/.exec(location.hash);if(m)rcOpen(m[1])})();
 window.PP=PP;
 
-</script></body></html>
+</script>
+<script>
+(()=>{if(!window.React||!window.PPh)return;const{useState:S,useRef:R,useEffect:E,useLayoutEffect:LE}=React,h=PPh,Ic=PPIc;
+const jget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},jset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const G=jget('pp-fw',{});let MNS=jget('pp-menus',[]),SV=jget('pp-saved',[]),fwz=80;
+const IB=({n,t,f,x})=>h('button',Object.assign({className:'b',title:t,onClick:f,onMouseDown:e=>e.preventDefault()},x),h(Ic,{n}));
+function Win({id,title,def,onClose,actions,ctl,onTitle,bodyRef,children}){
+ const[g,sg]=S(()=>Object.assign({x:90+(Object.keys(G).length%6)*28,y:90+(Object.keys(G).length%6)*28,w:260,h:220},def,G[id])),[z,sz]=S(++fwz),el=R();
+ const put=(p,save=true)=>sg(o=>{const n={...o,...p};if(save){G[id]=Object.assign(G[id]||{},n,{open:true});jset('pp-fw',G)}return n});
+ if(ctl)ctl.current={g,put,el:el.current};
+ const drag=e=>{if(e.target.closest('button'))return;const t=e.currentTarget,dx=e.clientX-g.x,dy=e.clientY-g.y;t.setPointerCapture(e.pointerId);t.onpointermove=m=>put({x:clamp(m.clientX-dx,0,innerWidth-60),y:clamp(m.clientY-dy,0,innerHeight-40)},false);t.onpointerup=()=>{t.onpointermove=t.onpointerup=null;put({})}};
+ const rsz=e=>{e.preventDefault();const t=e.currentTarget,sx=e.clientX,sy=e.clientY,w0=g.w,h0=g.h;t.setPointerCapture(e.pointerId);t.onpointermove=m=>put({w:Math.max(150,w0+m.clientX-sx),h:Math.max(96,h0+m.clientY-sy)},false);t.onpointerup=()=>{t.onpointermove=t.onpointerup=null;put({})}};
+ return h('div',{ref:el,className:'fl',style:{left:g.x,top:g.y,width:g.w,height:g.h,zIndex:z},onPointerDown:()=>sz(++fwz),onMouseDown:e=>{if(e.target.closest('button'))e.preventDefault()}},
+  h('div',{className:'flh',onPointerDown:drag},h('span',{className:'flt',title:onTitle?'Double-click to rename':'',onDoubleClick:onTitle},title),actions,IB({n:'x',t:'Close',f:onClose})),
+  h('div',{className:'flb',ref:bodyRef},children),h('i',{className:'flr',onPointerDown:rsz}))}
+function MenuWin({m,upd,del,close}){const[ed,setEd]=S(false),[sel,setSel]=S(''),[lb,setLb]=S(''),[tx,setTx]=S(''),ctl=R(),prev=R(null),body=R(),n=m.btns.length;
+ const toggle=()=>{const c=ctl.current;if(!ed)prev.current=c.g.h;else if(prev.current!=null){c.put({h:prev.current});prev.current=null}setEd(!ed)};
+ LE(()=>{const c=ctl.current,b=body.current;if(!ed||!c||!c.el||!b)return;const need=Math.min(innerHeight-24,b.scrollHeight+(c.el.offsetHeight-b.clientHeight)+2);if(c.g.h<need)c.put({h:need})},[ed,n,sel]);
+ const add=b=>upd(m.btns.concat([b]));
+ const keys=m.btns.map((x,i)=>{let a=null;if(x.k==='a'){a=byId[x.id];if(!a)return null}
+  const p={key:i,className:'k'+(ed?' del':'')+(a?' '+a.cls+(a.v?' v':''):''),title:a?(NM[a.id]||a.label):x.tex,onMouseDown:e=>e.preventDefault(),onClick:()=>{if(ed)upd(m.btns.filter((_,j)=>j!==i));else runBtn(x)}};
+  return a?h('button',Object.assign(p,{dangerouslySetInnerHTML:{__html:a.html||esc(a.label)}})):h('button',Object.assign(p,{style:{fontSize:14}}),x.lbl||x.tex)});
+ return h(Win,{id:'m'+m.id,title:m.name,ctl,bodyRef:body,def:{w:250,h:190},onClose:close,onTitle:()=>{const t=prompt('Rename menu',m.name);if(t&&t.trim())upd(m.btns,t.trim())},
+  actions:[h(IB,{key:'e',n:ed?'check':'edit',t:ed?'Done editing':'Edit buttons',f:toggle,x:{className:'b'+(ed?' on':'')}}),h(IB,{key:'d',n:'trash',t:'Delete this menu',f:()=>{if(confirm('Delete menu "'+m.name+'"?'))del()}})]},
+  h('div',{className:'flg'},keys),!n&&!ed?h('p',{className:'mut'},'Empty menu. Press the pencil to add buttons.'):null,
+  ed?h('div',{className:'flf'},h(KeyLib,{onPick:id=>add({k:'a',id}),max:150}),
+   h('input',{placeholder:'Button label (e.g. x squared)',value:lb,onChange:e=>setLb(e.target.value)}),h('input',{placeholder:'LaTeX or text to insert (e.g. x^{2})',value:tx,onChange:e=>setTx(e.target.value)}),
+   h('button',{className:'b pri',onClick:()=>{if(!tx.trim())return toast('Type what the button should insert');add({k:'t',lbl:lb.trim(),tex:tx.trim()});setLb('');setTx('')}},'Add custom button')):null)}
+function runBtn(x){if(x.k==='a')return dockRun(x.id);if(!U.box){toast('Click on the page with the Write tool first');return}
+ try{if(!looksLatex(x.tex)&&U.mode==='text'&&!U.atom){[...x.tex].forEach(c=>insText(c));return}const ns=looksLatex(x.tex)?parseLatex(x.tex).nodes:parseText(x.tex,true);if(!U.atom)startAtomEmpty();putA(ns)}catch(e){toast('Could not read that button')}}
+function thumb(j){const prev=EXPORT;EXPORT=true;let o;try{const r=row(des(j),20),W=Math.ceil(r.w)+10,H=Math.ceil(r.a+r.d)+10;o=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" fill="currentColor">${r.draw(5,5+r.a)}</svg>`}catch(e){o='<span>?</span>'}EXPORT=prev;return o}
+function SavedWin({items,set,close}){const[cf,setCf]=S(null),t=R();const ask=id=>{setCf(id);clearTimeout(t.current);t.current=setTimeout(()=>setCf(null),2500)};
+ const save=()=>{if(!U.atom||!U.atom.root.length)return toast('Click inside an equation first');const r=selRange();set([{id:uid(),j:ser(r?r.arr.slice(r.a,r.b):U.atom.root)},...items])};
+ return h(Win,{id:'saved',title:'Saved equations',def:{w:300,h:320},onClose:close,actions:h('button',{className:'b pri',onMouseDown:e=>e.preventDefault(),onClick:save,title:'Save the selection, or the equation you are editing'},h(Ic,{n:'plus'}),h('span',null,'Save'))},
+  items.length?items.map(it=>h('div',{className:'fls',key:it.id},h('div',{className:'th',dangerouslySetInnerHTML:{__html:thumb(it.j)},onClick:()=>{if(!U.box)return toast('Click on the page with the Write tool first');if(!U.atom)startAtomEmpty();putA(des(it.j))}}),
+   cf===it.id?h('button',{className:'b warn',onClick:()=>{set(items.filter(x=>x!==it));setCf(null)}},'Delete?'):h(IB,{n:'trash',t:'Delete',f:()=>ask(it.id)}))):h('p',{className:'mut'},'Nothing saved yet. Click inside an equation (or select part of one), then press Save.'))}
+function KeyBtn({a,x}){return h('button',Object.assign({className:'k '+a.cls+(a.v?' v':''),title:NM[a.id]||a.label,onMouseDown:e=>e.preventDefault(),dangerouslySetInnerHTML:{__html:a.html||esc(a.label)}},x))}
+function KeyLib({onPick,max}){const[q,setQ]=S(''),t=q.trim().toLowerCase(),L=A.filter(a=>!t||(NM[a.id]||a.label||'').toLowerCase().includes(t)||a.id.toLowerCase().includes(t));
+ return h('div',{className:'klib'},h('input',{placeholder:'Search keys',value:q,onChange:e=>setQ(e.target.value)}),h('div',{className:'klg',style:max?{maxHeight:max,flex:'none'}:null},L.map(a=>h(KeyBtn,{key:a.id,a,x:{onClick:()=>onPick(a.id),draggable:true,onDragStart:e=>e.dataTransfer.setData('text/key',a.id)}})),!L.length?h('p',{className:'mut'},'No keys match'):null))}
+function KeyEditor({open,close}){const[,f]=S(0),[sel,setSel]=S(null),[ar,setAr]=S(null),sv=()=>{LAY=LAY.filter((r,i)=>r.length||i===ar);saveLAY();buildDock();f(n=>n+1)};
+ const row=ar!=null&&LAY[ar]?ar:LAY.length-1,cs=sel&&LAY[sel[0]]&&LAY[sel[0]][sel[1]]?sel:null;
+ const pick=id=>{if(cs)LAY[cs[0]][cs[1]]=id;else{if(!LAY[row])LAY.push([]);if(LAY[row].length>=12)return toast('That row is full (12 keys)');LAY[row].push(id)}sv()};
+ const drop=(e,r,i)=>{e.preventDefault();e.stopPropagation();let id=e.dataTransfer.getData('text/key');const mv=e.dataTransfer.getData('text/mv');if(mv){const[a,b]=mv.split(',').map(Number);id=LAY[a][b];LAY[a].splice(b,1);if(a===r&&i!=null&&b<i)i--}if(!id)return;if(r>=LAY.length)LAY.push([id]);else{if(LAY[r].length>=12&&!mv)return;LAY[r].splice(i==null?LAY[r].length:i,0,id)}setSel(null);sv()};
+ const mvk=d=>{const[r,i]=cs,R=LAY[r],j=i+d;if(j<0||j>=R.length)return;[R[i],R[j]]=[R[j],R[i]];setSel([r,j]);sv()};
+ return h('div',{className:'modal',id:'kl',hidden:!open,onMouseDown:e=>{if(e.target===e.currentTarget)close()}},h('div',{className:'box ke'},
+  h('div',{style:{display:'flex',alignItems:'center',gap:8}},h('h2',{style:{margin:0,flex:1}},'Customize keypad'),h(IB,{n:'x',t:'Close',f:close})),
+  h('p',{className:'hint',style:{margin:0}},'This is your keypad. Drag keys to rearrange, or select a key and pick another from the library to swap it. Click a row to choose where new keys land.'),
+  h('div',{className:'kep'},LAY.map((r,ri)=>h('div',{key:ri,className:'ker'+(ri===row?' act':''),onClick:()=>setAr(ri),onDragOver:e=>e.preventDefault(),onDrop:e=>drop(e,ri,null)},
+    h('div',{className:'kerc'},h(IB,{n:'up',t:'Move row up',f:()=>{if(ri>0){[LAY[ri],LAY[ri-1]]=[LAY[ri-1],LAY[ri]];setAr(ri-1);setSel(null);sv()}}}),h(IB,{n:'trash',t:'Delete row',f:()=>{LAY.splice(ri,1);setSel(null);setAr(null);sv()}})),
+    h('div',{className:'kerk'},r.map((id,ki)=>{const a=byId[id];return h(KeyBtn,{key:id+ki,a,x:{className:'k '+a.cls+(a.v?' v':'')+(cs&&cs[0]===ri&&cs[1]===ki?' sel':''),draggable:true,onDragStart:e=>e.dataTransfer.setData('text/mv',ri+','+ki),onDragOver:e=>e.preventDefault(),onDrop:e=>drop(e,ri,ki),onClick:e=>{e.stopPropagation();setAr(ri);setSel(cs&&cs[0]===ri&&cs[1]===ki?null:[ri,ki])}}})}),!r.length?h('span',{className:'mut'},'Empty row: pick or drop keys here'):null))),
+   h('div',{className:'ker new',onDragOver:e=>e.preventDefault(),onDrop:e=>drop(e,LAY.length,null),onClick:()=>{LAY.push([]);setAr(LAY.length-1);setSel(null);f(n=>n+1)}},h(Ic,{n:'plus'}),h('span',null,'Add a row'))),
+  cs?h('div',{className:'kesel'},h('b',null,'Selected: '+(NM[LAY[cs[0]][cs[1]]]||byId[LAY[cs[0]][cs[1]]].label)),h(IB,{n:'prev',t:'Move left',f:()=>mvk(-1)}),h(IB,{n:'next',t:'Move right',f:()=>mvk(1)}),h('button',{className:'b warn',onClick:()=>{LAY[cs[0]].splice(cs[1],1);setSel(null);sv()}},'Remove'),h('button',{className:'b',onClick:()=>setSel(null)},'Deselect'),h('span',{className:'mut'},'Now pick a library key to swap it')):h('div',{className:'kesel'},h('span',{className:'mut'},'Key library: click to add to the highlighted row, or drag onto a row')),
+  h(KeyLib,{onPick:pick}),
+  h('div',{style:{display:'flex',justifyContent:'space-between'}},h('button',{className:'b',onClick:()=>{LAY=DEFLAY.map(r=>r.slice());setSel(null);setAr(null);sv()}},'Reset layout'),h('button',{className:'b pri',onClick:close},'Done'))))}
+function Panels(){const[menus,setM]=S(MNS),[sv,setSv]=S(SV),[open,setO]=S(()=>Object.fromEntries(Object.keys(G).filter(k=>G[k].open).map(k=>[k,1]))),[kl,setKl]=S(false);
+ const so=(id,v)=>{setO(o=>({...o,[id]:v}));G[id]=Object.assign(G[id]||{},{open:!!v});jset('pp-fw',G)},sm=l=>{MNS=l;jset('pp-menus',l);setM(l)},ss=l=>{SV=l;jset('pp-saved',l);setSv(l)};
+ E(()=>{const a=()=>setO(o=>{const n=Object.keys(o).some(k=>o[k])?{}:{launch:1};Object.keys(G).forEach(k=>{G[k].open=!!n[k]});jset('pp-fw',G);return n}),b=()=>setKl(true);addEventListener('pp:menus',a);addEventListener('pp:kl',b);return()=>{removeEventListener('pp:menus',a);removeEventListener('pp:kl',b)}},[]);
+ const mk=()=>{const m={id:uid(),name:'Menu '+(menus.length+1),btns:[]};sm([...menus,m]);so('m'+m.id,1)};
+ return h(React.Fragment,null,
+  open.launch?h(Win,{id:'launch',title:'Menus',def:{w:210,h:240},onClose:()=>so('launch',0)},
+   h('button',{className:'b',style:{width:'100%',justifyContent:'flex-start'},onClick:()=>so('saved',1)},h(Ic,{n:'mark'}),h('span',null,'Saved equations')),
+   menus.map(m=>h('button',{key:m.id,className:'b',style:{width:'100%',justifyContent:'flex-start'},onClick:()=>so('m'+m.id,1)},h(Ic,{n:'menus'}),h('span',null,m.name))),
+   h('button',{className:'b pri',style:{width:'100%',marginTop:8},onClick:mk},h(Ic,{n:'plus'}),h('span',null,'New menu'))):null,
+  open.saved?h(SavedWin,{items:sv,set:ss,close:()=>so('saved',0)}):null,
+  menus.map(m=>open['m'+m.id]?h(MenuWin,{key:m.id,m,close:()=>so('m'+m.id,0),upd:(b,name)=>sm(menus.map(x=>x===m?{...x,btns:b,name:name||x.name}:x)),del:()=>{sm(menus.filter(x=>x!==m));so('m'+m.id,0);delete G['m'+m.id];jset('pp-fw',G)}}):null),
+  h(KeyEditor,{open:kl,close:()=>setKl(false)}))}
+document.getElementById('modep').onclick=()=>toggleMode();
+ReactDOM.createRoot(document.getElementById('pmount')).render(h(Panels));
+})();
+</script>
+</body></html>
